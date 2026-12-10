@@ -1,0 +1,14 @@
+# Xcode Theme for OpenIDEA — data-only theme plugin (no wasm, no permissions).
+id = "linhaogit.xcode-theme"
+name = "Xcode Theme"
+version = "1.0.0"
+description = "Xcode Dark for OpenIDEA: Apple's editor palette extended to the whole IDE, with tuned contrast and terminal colors."
+authors = ["linhaogit"]
+license = "MIT"
+change-notes = "1.0.0 — first release: ported from Antelle's IntelliJ Xcode Dark theme, all OpenIDEA tokens covered, contrast tuned."
+engines.openidea = "^1.0"
+categories = ["themes"]
+
+[[contributes.themes]]
+path = "themes/xcode-theme.theme.json"
+editor-scheme = "themes/xcode-theme.scheme.json"
