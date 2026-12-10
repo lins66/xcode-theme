@@ -53,6 +53,12 @@ xcode-theme/
 └─ README.md
 ```
 
+## 下载与发布
+
+- 已签名安装包：[v1.0.0 Release](https://github.com/linhaogit/xcode-theme/releases/tag/v1.0.0)
+- SHA-256：`b9a7f4ba59ae56a691ab73de774262b507777acd5c13c00869ba947839300c18`
+- 社区市场索引条目见 `publish/`，提交说明见 [publish/README.md](publish/README.md)。
+
 ## 许可与署名
 
 本移植版基于 Antelle 的 MIT 许可作品，原版权归 **Antelle** 所有；移植、补全与调色由 **linhaogit** 完成，同样以 MIT 发布。完整许可见 [LICENSE](LICENSE)。
